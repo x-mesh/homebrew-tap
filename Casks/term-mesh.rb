@@ -1,6 +1,6 @@
 cask "term-mesh" do
-  version "0.314.0"
-  sha256 "ad184da6a43845fa12fe5ebc034ceaa31f8fe4d200ccdd1c59dcfa8ffb12af28"
+  version "0.315.0"
+  sha256 "16cf743be23f4d2acaa8cf844c5da067b13a061b01f875c4c817f51e72765372"
 
   url "https://github.com/x-mesh/term-mesh/releases/download/v#{version}/term-mesh-macos-#{version}.dmg"
   name "term-mesh"
@@ -12,6 +12,7 @@ cask "term-mesh" do
     strategy :github_latest
   end
 
+  conflicts_with cask: "x-mesh/tap/term-mesh@preview"
   depends_on macos: :ventura
 
   app "term-mesh.app"
