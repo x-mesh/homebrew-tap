@@ -13,6 +13,7 @@ brew tap x-mesh/tap
 | `gk` | Cask | Git helper CLI | `brew install --cask x-mesh/tap/gk` |
 | `httprove` | Cask | HTTP(S) service diagnostics for SREs | `brew install --cask x-mesh/tap/httprove` |
 | `space-mesh` | Cask (macOS) | Disk space analyzer | `brew install --cask x-mesh/tap/space-mesh` |
+| `ssh-jumper` | Cask (macOS) | Menu bar app for SSH port forwarding and private network access | `brew install --cask x-mesh/tap/ssh-jumper` |
 | `term-mesh` | Cask (macOS) | Terminal emulator with agent orchestration | `brew install --cask x-mesh/tap/term-mesh` |
 | `aic` | Formula | Shell command error analyzer with LLM | `brew install x-mesh/tap/aic` |
 | `x-backup` | Formula | MongoDB/PostgreSQL backup and restore CLI | `brew install x-mesh/tap/x-backup` |
@@ -60,6 +61,7 @@ The release process of each tool writes its package file. The next release overw
 | `Casks/gk.rb` | `homebrew_casks` in `.goreleaser.yaml` of `x-mesh/gk` |
 | `Casks/httprove.rb` | `.github/workflows/release.yml` of `x-mesh/httprove` |
 | `Casks/space-mesh.rb` | `scripts/update-homebrew-cask.sh` of `x-mesh/space-mesh` |
+| `Casks/ssh-jumper.rb` | `scripts/update-homebrew-cask.sh` of `x-mesh/ssh-jumper` |
 | `Casks/term-mesh.rb` | `scripts/update-homebrew-cask.sh` of `x-mesh/term-mesh` |
 | `Formula/aic.rb` | Release workflow of `x-mesh/aic` |
 | `Formula/x-backup.rb` | `scripts/release.sh` of `x-mesh/x-backup` |
