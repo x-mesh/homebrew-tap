@@ -1,6 +1,6 @@
 cask "term-mesh@preview" do
-  version "0.316.0-preview.27"
-  sha256 "a2e1bebdcc97e3caedee5dd4b0f8ac74d40118e0d01adb6417364ba4d8105a0a"
+  version "0.316.0-preview.28"
+  sha256 "d69de544b00c909d813782d6758d8c7be1458a1babc5cdc1790e105649d324ff"
 
   url "https://github.com/x-mesh/term-mesh/releases/download/v#{version}/term-mesh-macos-#{version}.dmg"
   name "term-mesh"
