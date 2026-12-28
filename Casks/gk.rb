@@ -10,25 +10,25 @@ cask "gk" do
     end
   end
 
-  version "0.172.0"
+  version "0.172.1"
 
   on_macos do
     on_arm do
-      sha256 "d92b9f30cec7455cc242cf2038a604a59b2140dd34382d770c2f41be15d9debb"
+      sha256 "c78c0b30d37a856bb5e78d2b581001f2b0cd146693d0444b0e45823853fc3fa8"
       url "https://github.com/x-mesh/gk/releases/download/v#{version}/gk_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "62ddfdc7d2cce77b4d9c9e185633384221f71e776e9812177f6b1af43fd71644"
+      sha256 "cb24fe9f66b515b4c579ac0d64bc581e695ef2bf0ca0188b7e822e2a967e9f1d"
       url "https://github.com/x-mesh/gk/releases/download/v#{version}/gk_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "15cf8da8ce5a5584c08849ab8b2e8c76be99ed99648c93433994be5128a1ceeb"
+      sha256 "0b7c44d50b4e4cb200e5db15440618faaaa8721eaaea26657f4cbe90596fe825"
       url "https://github.com/x-mesh/gk/releases/download/v#{version}/gk_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5dd378186c59365e11f9cf46f973f01e2ac776c295beb098982e39b53633f12d"
+      sha256 "3c4afaa89fe0f789a4be0abdf24752b4836cfacba05a33570173b61a58fb0bfa"
       url "https://github.com/x-mesh/gk/releases/download/v#{version}/gk_linux_amd64.tar.gz"
     end
   end
@@ -45,7 +45,7 @@ cask "gk" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     gk uses git under the hood. Ensure git >= 2.38 is installed (>= 2.40 recommended).
   EOS
 end
