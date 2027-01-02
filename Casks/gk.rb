@@ -10,25 +10,25 @@ cask "gk" do
     end
   end
 
-  version "0.173.7"
+  version "0.173.8"
 
   on_macos do
     on_arm do
-      sha256 "d75a5c2fc3e714a33ff370e42871d48975e9f7b464ca044fd724e9f8fde6e775"
+      sha256 "d3970e327ba875dd54cfa5cc8f3162fb2449c67732bddffb7e3766d00128ee9e"
       url "https://github.com/x-mesh/gk/releases/download/v#{version}/gk_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6f7f6754a22ba5fe108d9349723a312a0b49930ed37754c959dfced3b9671893"
+      sha256 "f93eeaf447f44872f729c32e0770fc608a97de53202b8f4ec8a68b039d231d50"
       url "https://github.com/x-mesh/gk/releases/download/v#{version}/gk_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "066a6d456de0689a0adc96d7e9059c1728d3958e05d78421332b2c0735be92c4"
+      sha256 "7e7444e9aa4310218407008e5b650a9582fc0b64fa301397e6f70a66bba1f6ee"
       url "https://github.com/x-mesh/gk/releases/download/v#{version}/gk_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "57fea1802351bc99a110a38e57a9a2e069acdfe00d23bd90b62998b8a1dd279d"
+      sha256 "5566674ace3258055bfac28015a314d763a7551dc345d78633952985387bcf3a"
       url "https://github.com/x-mesh/gk/releases/download/v#{version}/gk_linux_amd64.tar.gz"
     end
   end
